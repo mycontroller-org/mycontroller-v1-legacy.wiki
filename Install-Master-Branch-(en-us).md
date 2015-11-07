@@ -18,6 +18,7 @@ Java HotSpot(TM) Client VM (build 25.0-b70, mixed mode)
 ```
 Java is installed correctly.
 If not follow step 4
+
 Step 2 - Check maven
 ```
 mvn -version
@@ -46,11 +47,11 @@ If not follow step 6
 
 Step 4
 
-To instal JDK1.8 follow this the steps on this [Website](http://www.rpiblog.com/2014/03/installing-oracle-jdk-8-on-raspberry-pi.html)
+To instal JDK1.8 follow the steps on this [Website](http://www.rpiblog.com/2014/03/installing-oracle-jdk-8-on-raspberry-pi.html)
 
 Step 5
 
-To install Maven follow this the steps on this [Website](https://www.xianic.net/post/installing-maven-on-the-raspberry-pi/)
+To install Maven follow the steps on this [Website](https://www.xianic.net/post/installing-maven-on-the-raspberry-pi/)
 
 Step 6
 
