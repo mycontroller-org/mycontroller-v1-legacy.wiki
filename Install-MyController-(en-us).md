@@ -1,5 +1,21 @@
-At the moment you have 2 options to install:
+Create a directory of your choice for example **mycontroller** .
 
-1. Install stable release. [Here](https://github.com/mycontroller-org/mycontroller/wiki/Install-Master-Branch-%28en-us%29)
+```
+mkdir mycontroller
+```
 
-2. Install development snapshot from Master-Branch. [Here](https://github.com/mycontroller-org/mycontroller/wiki/Install-Master-Branch-%28en-us%29)
+To install a stable release,get latest one from [here.](https://github.com/mycontroller-org/mycontroller/releases)
+
+Download release for example
+```
+wget https://github.com/mycontroller-org/mycontroller/releases/download/0.0.2-alpha5/mycontroller-standalone-0.0.2-alpha5-bundle.zip
+```
+Check file exists
+```
+dir
+```
+If file exists extract it for example
+```
+unzip mycontroller-standalone-0.0.2-alpha5-bundle.zip
+```
+That´s it
