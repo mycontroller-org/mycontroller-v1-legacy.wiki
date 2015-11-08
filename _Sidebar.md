@@ -10,7 +10,7 @@
 ***
 
 ### Documentation
- * [[test|test]]
+ * [[Links|Documentation]]
 
 ***
 
