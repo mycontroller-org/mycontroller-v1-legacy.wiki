@@ -5,7 +5,7 @@
 ***
 
 ### Configuration
- * [[test|test]]
+ * [[Autostart Server|Autostart Server (en us)]]
 
 ***
 
