@@ -8,6 +8,7 @@
  * [[Autostart Server|Autostart Server (en us)]]
  * [[Config file|Config file (en us)]]
  * [[Select gateway|Select gateway (en us)]]
+ * [[Serial Gateway|Serial Gateway (en us)]]
 
 ***
 
