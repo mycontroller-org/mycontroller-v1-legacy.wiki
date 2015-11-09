@@ -18,3 +18,6 @@
 
 ### Hardware
  * [[test|test]]
+
+### Utils
+ * [[Автоматическое обновление MySensors с GitHub|Автоматическое обновление MySensors с GitHub (ru ru)]]
