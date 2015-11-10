@@ -17,6 +17,8 @@
  * [[Serial Gateway|Serial Gateway (en us)]]
  * [[Ethernet Gateway|Ethernet Gateway (en us)]]
  * [[MQTT Gateway|MQTT Gateway (en us)]]
+ * [[Database|Database (en us)]]
+ * [[Webserver|Webserver (en us)]]
 
 ***
 
