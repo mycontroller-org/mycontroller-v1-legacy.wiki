@@ -5,6 +5,9 @@
 ***
 
 ### Installation
+System Requirements * [[Normal installation|Install MyController (en us)]]
+ * [[Supported Platforms|(en us)]]
+Download * [[Normal installation|Install MyController (en us)]]
  * [[Normal installation|Install MyController (en us)]]
  * [[Install Master Branch|Install Master Branch (en us)]]
 
