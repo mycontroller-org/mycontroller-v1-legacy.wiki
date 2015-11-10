@@ -46,5 +46,14 @@
 
 ***
 
+### Sensors
+ * [[Sensors|Sensors (en us)]]
+ * [[Add|Add Sensor (en us)]]
+ * [[Edit|Edit Sensor (en us)]]
+ * [[Delete|Delete Sensor (en us)]]
+ * [[Filter|Filter Sensor (en us)]]
+
+***
+
 ### Utilities
  * [[Автоматическое обновление MyController с GitHub|Автоматическое обновление MyController с GitHub (ru ru)]]
