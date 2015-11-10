@@ -32,8 +32,19 @@
 
 ***
 
-### Hardware
- * [[test|test]]
+### Nodes
+ * [[Nodes|Nodes (en us)]]
+ * [[Auto Discover|Auto Discover (en us)]]
+ * [[Add Manually|Add Manually (en us)]]
+ * [[Reboot|Reboot (en us)]]
+ * [[Erase EEPROM|Erase EEPROM (en us)]]
+ * [[Edit|Edit (en us)]]
+ * [[Delete|Delete (en us)]]
+ * [[Battery Usage Report|Battery Usage Report (en us)]]
+ * [[Mapping Firmware|Mapping Firmware (en us)]]
+ * [[Update Firmware|Update Firmware (en us)]]
 
-### Utils
+***
+
+### Utilities
  * [[Автоматическое обновление MyController с GitHub|Автоматическое обновление MyController с GitHub (ru ru)]]
