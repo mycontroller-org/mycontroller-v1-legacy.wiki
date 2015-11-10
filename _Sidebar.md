@@ -29,4 +29,4 @@
  * [[test|test]]
 
 ### Utils
- * [[Автоматическое обновление MySensors с GitHub|Автоматическое обновление MySensors с GitHub (ru ru)]]
+ * [[Автоматическое обновление MyController с GitHub|Автоматическое обновление MyController с GitHub (ru ru)]]
