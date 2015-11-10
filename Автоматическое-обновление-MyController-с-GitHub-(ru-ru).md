@@ -59,7 +59,7 @@ echo -e "\e[32m[+++++++++-][`date +%F--%H-%M`]---------- Copy $FileConfig to Fol
 cp -v $FolderFileConf$FileConfig $ToTargetFolder/conf/$FileConfig
 rm $ToTargetFolder/bin/start.bat
 echo -e "\e[35m[++++++++++][`date +%F--%H-%M`]---------- GOOOOOOD -------------------------------------------------------\033[0m"
-sh $ToTargetFolder/bin/start.sh
+exec $ToTargetFolder/bin/start.sh
 echo -e "\e[35m[++++++++++][`date +%F--%H-%M`]---------- Start Service MyController--------------------------------------\033[0m"
 
 
