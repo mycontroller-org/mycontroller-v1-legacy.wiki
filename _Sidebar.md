@@ -1,3 +1,7 @@
+### Introduction
+ * [[Introduction|Introduction (en us)]]
+ * [[Technology|Technology (en us)]]
+
 ### Installation
  * [[Normal installation|Install MyController (en us)]]
  * [[Install Master Branch|Install Master Branch (en us)]]
