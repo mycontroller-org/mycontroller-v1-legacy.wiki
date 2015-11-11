@@ -27,11 +27,6 @@
 
 ***
 
-### Documentation
- * [[Links|Documentation]]
-
-***
-
 ### Nodes
  * [[Nodes|Nodes (en us)]]
  * [[Auto Discover|Auto Discover (en us)]]
@@ -57,3 +52,10 @@
 
 ### Utilities
  * [[Автоматическое обновление MyController с GitHub|Автоматическое обновление MyController с GitHub (ru ru)]]
+
+***
+
+### Documentation
+ * [[Links|Documentation]]
+
+***
