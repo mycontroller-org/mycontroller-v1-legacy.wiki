@@ -1,0 +1,1 @@
+Navigate to node page, by clicking the **+** icon on top of right side corner of the node table you can add new node.
