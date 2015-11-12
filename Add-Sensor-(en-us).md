@@ -5,7 +5,7 @@ will added automatically.
 
 To add new sensor manually click on the icon and follow the pop-up screen.
 
-**Note: **
+**Note:**
 
 If MyController.org receives any data related to sensor that you have added already will be 
 overwritten.
