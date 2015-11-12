@@ -1,0 +1,1 @@
+If you want to change the node name, type, version etc., click on the icon and follow the pop-up screen.
