@@ -1,0 +1,1 @@
+Suppose you want to filter only switch type sensors, type status on filter box.
