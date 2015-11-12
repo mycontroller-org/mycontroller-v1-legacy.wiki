@@ -1,0 +1,1 @@
+We can filter sensors by two options. By node and by text.
