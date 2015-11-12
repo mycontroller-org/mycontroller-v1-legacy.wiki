@@ -1,0 +1,1 @@
+Particular Sensor data will be refreshed by clicking refresh icon on right side top corner of the action board.
