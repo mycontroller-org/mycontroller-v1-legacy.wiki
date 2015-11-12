@@ -1,0 +1,1 @@
+Click on the icon. Then confirm Reboot. The selected node will be rebooted.
