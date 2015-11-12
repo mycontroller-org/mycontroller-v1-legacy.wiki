@@ -1,0 +1,1 @@
+You can edit sensor details by clicking icon you can update sensor Name, Type and variable type(s). 
