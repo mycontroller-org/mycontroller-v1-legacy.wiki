@@ -50,6 +50,24 @@
 
 ***
 
+### Action Board
+ * [[Action Board|Action Board (en us)]]
+ * [[Filter|Filter (en us)]]
+ * [[Filter by node|Filter by node (en us)]]
+ * [[Filter by text |Filter by text (en us)]]
+ * [[Refresh|Refresh (en us)]]
+ * [[Buttons|Buttons (en us)]]
+ * [[Buttons On/Off|Buttons On-Off (en us)]]
+ * [[Buttons Send Payload|Buttons Send Payload (en us)]]
+ * [[Buttons Lock/Unlock|Buttons Lock-Unlock (en us)]]
+ * [[Other Buttons|Other Buttons (en us)]]
+ * [[Graphical Report|Graphical Report (en us)]]
+ * [[Timer|Timer (en us)]]
+ * [[Alarm|Alarm (en us)]]
+ * [[Forward Payload|Forward Payload (en us)]]
+
+***
+
 ### Utilities
  * [[Автоматическое обновление MyController с GitHub|Автоматическое обновление MyController с GitHub (ru ru)]]
 
