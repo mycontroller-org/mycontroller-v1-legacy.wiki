@@ -1,0 +1,1 @@
+By selecting this icon you can set your RGB/RGBW color on live.
