@@ -60,6 +60,7 @@
  * [[Buttons On/Off|Buttons On-Off (en us)]]
  * [[Buttons Send Payload|Buttons Send Payload (en us)]]
  * [[Buttons Lock/Unlock|Buttons Lock-Unlock (en us)]]
+ * [[Buttons RGB and RGBW|Buttons RGB and RGBW (en us)]]
  * [[Other Buttons|Other Buttons (en us)]]
  * [[Graphical Report|Graphical Report (en us)]]
  * [[Timer|Timer (en us)]]
