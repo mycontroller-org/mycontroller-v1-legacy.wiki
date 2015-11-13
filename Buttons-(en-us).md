@@ -1,0 +1,1 @@
+You can control most of all events via buttons.
