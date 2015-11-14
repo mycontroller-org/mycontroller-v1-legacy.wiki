@@ -34,6 +34,7 @@ echo -e "\e[32m[----------][`date +%F--%H-%M`]---------- Stop Sevice MyControlle
 sh $ToTargetFolder/bin/stop.sh
 echo -e "\e[31m[----------][`date +%F--%H-%M`]---------- REMOUTE FILE!!!!!-----------------------------------------------\033[0m"
 rm -R /home/genius/mycontroller
+rm -R /home/genius/old_mycontroller
 echo -e "\e[32m[+---------][`date +%F--%H-%M`]---------- Add Patch Maven-------------------------------------------------\033[0m"
 export PATH=/opt/apache-maven-3.3.3/bin:$PATH
 echo -e "\e[32m[+---------][`date +%F--%H-%M`]---------- PATH:\033[0m"$PATH
@@ -59,12 +60,14 @@ echo -e "\e[32m[+++++++++-][`date +%F--%H-%M`]---------- Copy $FileConfig to Fol
 cp -v $FolderFileConf$FileConfig $ToTargetFolder/conf/$FileConfig
 rm $ToTargetFolder/bin/start.bat
 echo -e "\e[35m[++++++++++][`date +%F--%H-%M`]---------- GOOOOOOD -------------------------------------------------------\033[0m"
-$ToTargetFolder/bin/start.sh
+sed 's/Xmx40m/Xmx512m/g' -i $ToTargetFolder/bin/start.sh
+$ToTargetFolder/bin/start.sh &
 echo -e "\e[35m[++++++++++][`date +%F--%H-%M`]---------- Start Service MyController--------------------------------------\033[0m"
-
+service smbd restart
 
 SETTINGS=`stty -g`
 stty -echo
 read -n 1
 stty $SETTINGS
+
 ```
