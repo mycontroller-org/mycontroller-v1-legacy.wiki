@@ -7,6 +7,12 @@
 5.  Распаковывает скомпилированный образ *.tar.gz в корень диска 
 6.  Удаляет ненужный *.bat и запускает службу MyController
 
+### Подготовка перед Первым запуском
+```
+git clone https://github.com/andsel/moquette
+cd moquette
+mvn package install
+```
 ### Для работы скрипта требуется установленные:
 ```
 maven (установлен в /opt)
