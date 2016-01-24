@@ -12,6 +12,9 @@
 git clone https://github.com/andsel/moquette
 cd moquette
 mvn package install
+git clone https://github.com/twilio/twilio-java
+cd twilio-java
+mvn install
 ```
 ### Для работы скрипта требуется установленные:
 ```
