@@ -17,7 +17,7 @@ Without explaining the obvious,... some interesting settings that you may want t
 _Resources logs level_ => to enable higher debugging level for node communication you may want to increase this value to 'Trace'.
 just beware that this will increase the load on your system and increases the amount of write access to your disk (important when using eq Raspberry with SD card).
 
-_Nodes alive check interval _=> specifies how frequently MyController will request a heartbeat from each node.
+_Nodes alive check interval_ => specifies how frequently MyController will request a heartbeat from each node.
 
 
 ***
