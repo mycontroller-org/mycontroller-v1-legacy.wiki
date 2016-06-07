@@ -24,6 +24,7 @@
  * [[Webserver|Webserver (en us)]]
  * [[Logger|Logger (en us)]]
  * [[Start/Stop Server|Start Stop Server (en us)]]
+ * [[Settings|Settings (en us)]]
 
 ***
 
