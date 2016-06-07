@@ -1,7 +1,7 @@
 System tab consists of two blocks:
 Location and MyController
 
-# **Location**
+### Location
 
 Specify where your mycontroller is located on the face of the earth ,... specify the Latitude and Longitude.
 You can retrieve these values from browsing your location in eg. Google earth.
@@ -10,7 +10,7 @@ Click the 'Update' button to get a location that your browser guesses ( also pre
 
 Click 'Edit' to modify the values, hit 'save' to store the new values.
 
-# **MyController**
+### MyController
 
 Without explaining the obvious,... some interesting settings that you may want to adjust while setting up your Mycontroller
 
