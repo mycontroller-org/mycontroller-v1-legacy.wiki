@@ -1,6 +1,5 @@
-`
+```
 #!/bin/bash
-`
 clear\
 MYcont=/mycontroller
 export PATH=/opt/apache-maven-3.3.3/bin:$PATH
@@ -22,6 +21,6 @@ rm $MYcont/bin/start.bat
 ln -s $MYcont/bin/stop.sh /$HOME/stop.sh
 ln -s $MYcont/bin/start.sh /$HOME/start.sh
 ln -s $MYcont/logs/mycontroller.log /$HOME/mycontroller.log
-`
+```
 
 to create in the root folder
