@@ -72,6 +72,7 @@
 
 ### Utilities
  * [[Автоматическое обновление MyController с GitHub|Автоматическое обновление MyController с GitHub (ru ru)]]
+ * [[Install Script|Install Script]]
 
 ***
 
