@@ -1,6 +1,7 @@
 `
 #!/bin/bash
-clear
+`
+clear\
 MYcont=/mycontroller
 export PATH=/opt/apache-maven-3.3.3/bin:$PATH
 git clone https://github.com/mycontroller-org/mycontroller.git
