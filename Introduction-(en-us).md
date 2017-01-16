@@ -1,10 +1,10 @@
 
-[MyController.org](http://www.mycontroller.org) is a controller for the sensors, primarily focusing on the
+[MyController.org](http://www.mycontroller.org) is a controller for IoT sensors, primarily focusing on the
 [MySensors.org](http://www.mysensors.org) project. 
 
-In development, we carefully considered system resources. It will even run on the very first model of the Raspberry Pi.
+In development, we worked to minimize system resources requirements. It will even run on the very first model of the Raspberry Pi.
 
-You can control/monitor various [MySensors.org](http://www.mysensors.org) sensors with this controller. As MyController is a web application, you can access from anywhere you have internet access. It has various features including:
+You can control and monitor various [MySensors.org](http://www.mysensors.org) sensors with MyController. As MyController is a web application, you can access it from anywhere you have internet access. It has various features including:
   * firmware control for nodes
   * alarms
   * timers
